@@ -2,7 +2,7 @@
 
 ARG ARCH
 #UNCOMMENT
-# FROM golang:1.20 as builder
+# FROM golang:1.26 as builder
 
 WORKDIR /tmp/build
 
